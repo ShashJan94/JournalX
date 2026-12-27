@@ -4,7 +4,7 @@
 **Task:** Task 3 – Collecting memories: Develop a journal app
 **App name:** JournalX (`com.example.journalx`)
 **Platform:** Android (minSdk 26, targetSdk 37), Kotlin 2.2, Jetpack Compose, Material 3, Room
-**Repository:** _add your GitHub link here after pushing_ (see §11)
+**Repository:** https://github.com/ShashJan94/JournalX (see §11)
 
 ---
 
@@ -387,15 +387,9 @@ both light and dark mode.
 ## 11. Repository
 
 The complete project (code, resources, Gradle wrapper, Room schema, unit tests and emulator
-screenshots) is ready to push as a standalone GitHub repository:
+screenshots) is published on GitHub:
 
-```bash
-gh repo create JournalX --public --source . --push
-```
-
-Add the resulting URL here and in the README:
-
-`https://github.com/<your-user>/JournalX`
+`https://github.com/ShashJan94/JournalX`
 
 ---
 
